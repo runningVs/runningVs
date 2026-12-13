@@ -1,0 +1,24 @@
+name: Daily commit
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # every day at 06:17 UTC
+  workflow_dispatch:        # manual "Run workflow" button
+
+permissions:
+  contents: write
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Commit and push
+        run: |
+          date -u +"%Y-%m-%d %H:%M:%S UTC" >> activity.log
+          git config user.name "runningVs"
+          git config user.email "115737296+runningVs@users.noreply.github.com"
+          git add activity.log
+          git commit -m "chore: daily update $(date -u +%F)"
+          git push
