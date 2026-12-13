@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="runningVs - on GitHub since 2022">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1f2a5c"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="18" fill="url(#g)"/>
+  <g stroke="#58a6ff" stroke-width="6" stroke-linecap="round" opacity=".7">
+    <path d="M60 80h150M30 150h200M80 220h130" stroke-dasharray="60 30"><animate attributeName="stroke-dashoffset" from="180" to="0" dur="1.6s" repeatCount="indefinite"/></path>
+  </g>
+  <text x="270" y="160" font-family="Segoe UI,Arial,sans-serif" font-size="96" font-weight="700" fill="#f0f6fc">runningVs</text>
+  <text x="274" y="215" font-family="Consolas,monospace" font-size="30" fill="#7ee787">&gt; still running since 2022_</text>
+</svg>

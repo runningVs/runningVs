@@ -1,10 +1,24 @@
-- 👋 Hi, I’m @runningVs
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+<p align="center"><img src="assets/banner.svg" alt="runningVs - still running since 2022" width="100%"></p>
 
-<!---
-runningVs/runningVs is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# 👋 Hi, I'm @runningVs
+
+> This profile repository has been around since **October 2022**. Now it has a heartbeat.
+
+## 💓 Heartbeat
+
+<!-- heartbeat:start -->
+Waiting for the first run.
+<!-- heartbeat:end -->
+
+This block is updated **automatically** by GitHub Actions. These commits are a scheduled job, not manual work.
+
+## ⚙️ How it works
+
+```mermaid
+flowchart LR
+    A[⏰ Daily schedule] --> B[GitHub Actions]
+    B --> C[scripts/heartbeat.py]
+    C --> D[activity.log + README]
+    D --> E[🤖 automated commit]
+```
+

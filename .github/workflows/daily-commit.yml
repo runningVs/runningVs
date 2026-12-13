@@ -16,9 +16,9 @@ jobs:
 
       - name: Commit and push
         run: |
-          date -u +"%Y-%m-%d %H:%M:%S UTC" >> activity.log
+          python3 scripts/heartbeat.py
           git config user.name "runningVs"
           git config user.email "115737296+runningVs@users.noreply.github.com"
-          git add activity.log
-          git commit -m "chore: daily update $(date -u +%F)"
+          git add activity.log README.md
+          git commit -m "chore: heartbeat [automated] $(date -u +%F)"
           git push
