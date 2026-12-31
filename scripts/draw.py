@@ -1,4 +1,4 @@
-"""Draws the three SVG pictures of the profile. Standard library only."""
+"""Draws the SVG pictures of the profile. Standard library only."""
 
 CLAY, CLAY_DARK, LINE = "#b5452f", "#8f3322", "#f6e7d8"
 SKY, PARTY = "#3f7fe0", "#1c8f82"
@@ -254,5 +254,35 @@ def track(runs, planned, alt):
         out.append(f'<path d="M{x0} {y:g}H{end:g}" stroke="{color}" stroke-width="10"/>')
         out.append(f'<circle cx="{end:g}" cy="{y:g}" r="10" fill="{color}"/>')
         out.append(f'<text x="776" y="{y + 7:g}" text-anchor="end" fill="{color}" font-weight="{weight}">{late // 60}:{late % 60:02d}</text>')
+    out.append("</g></svg>\n")
+    return "\n".join(out)
+
+
+# Race bibs: skill, what it is used for, colour of the strip.
+SKILLS = (
+    ("JavaScript", "no frameworks", "#ffc94a"),
+    ("HTML, CSS", "light and dark themes", "#ff7a59"),
+    ("PWA", "works offline", "#7fd6a4"),
+    ("Node.js", "servers and tests", "#2fb7a3"),
+    ("Python", "scripts and graphics", "#6fa8ff"),
+    ("i18n", "EN, RU, ES", "#c79bf2"),
+)
+
+
+def skills(alt):
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" role="img" aria-label="{alt}">',
+        f'<rect width="800" height="372" rx="16" fill="{SKY}"/><g {FONT} text-anchor="middle" fill="{BOARD}">',
+    ]
+    for i, (name, use, color) in enumerate(SKILLS):
+        x, y = 24 + i % 3 * 256, 28 + i // 3 * 166
+        tilt = (-1.5, 1, -.8, 1.2, -1, 1.6)[i]
+        pins = "".join(f'<circle cx="{px}" cy="{py}" r="4.5" fill="{SKY}"/>' for px in (14, 226) for py in (14, 136))
+        out.append(
+            f'<g transform="translate({x} {y}) rotate({tilt} 120 75)"><rect width="240" height="150" rx="8" fill="#fffaf2"/>'
+            f'<path d="M0 28V8a8 8 0 0 1 8-8h224a8 8 0 0 1 8 8v20z" fill="{color}"/>{pins}'
+            f'<text x="120" y="83" font-size="35" font-weight="800">{name}</text>'
+            f'<text x="120" y="116" font-size="20">{use}</text></g>'
+        )
     out.append("</g></svg>\n")
     return "\n".join(out)

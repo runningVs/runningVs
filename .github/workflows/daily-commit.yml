@@ -2,7 +2,28 @@ name: Daily commit
 
 on:
   schedule:
-    - cron: "17 6 * * *"   # 06:17 UTC, the same time as PLANNED in heartbeat.py
+    # 20 attempts a day, UTC. The first one that starts makes the commit, the rest only check.
+    # One line each: heartbeat.py needs to know which attempt GitHub has started.
+    - cron: "17 6 * * *"   # same time as PLANNED in heartbeat.py
+    - cron: "47 6 * * *"
+    - cron: "17 7 * * *"
+    - cron: "47 7 * * *"
+    - cron: "17 8 * * *"
+    - cron: "47 8 * * *"
+    - cron: "17 9 * * *"
+    - cron: "47 9 * * *"
+    - cron: "17 10 * * *"
+    - cron: "47 10 * * *"
+    - cron: "17 11 * * *"
+    - cron: "47 11 * * *"
+    - cron: "17 12 * * *"
+    - cron: "47 12 * * *"
+    - cron: "17 13 * * *"
+    - cron: "47 13 * * *"
+    - cron: "17 14 * * *"
+    - cron: "47 14 * * *"
+    - cron: "17 15 * * *"
+    - cron: "47 15 * * *"
   push:                     # redraw after a manual change, without a new log line
     branches: [main]
     paths: ["scripts/**", "README.md", ".github/workflows/daily-commit.yml"]
@@ -23,9 +44,12 @@ jobs:
           ref: main
 
       - name: Log the run and redraw
+        env:
+          CRON: ${{ github.event.schedule }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
-            result=$(python3 scripts/heartbeat.py --log)
+            result=$(python3 scripts/heartbeat.py --log "$CRON")
+            echo "$result"
             message="chore: $result [automated]"
           else
             python3 scripts/heartbeat.py
