@@ -2,23 +2,38 @@ name: Daily commit
 
 on:
   schedule:
-    - cron: "17 6 * * *"   # every day at 06:17 UTC
-  workflow_dispatch:        # manual "Run workflow" button
+    - cron: "17 6 * * *"   # 06:17 UTC, the same time as PLANNED in heartbeat.py
+  push:                     # redraw after a manual change, without a new log line
+    branches: [main]
+    paths: ["scripts/**", "README.md", ".github/workflows/daily-commit.yml"]
+  workflow_dispatch:        # manual "Run workflow" button, redraw only
 
 permissions:
   contents: write
+
+concurrency:
+  group: daily-commit
 
 jobs:
   commit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
-      - name: Commit and push
+      - name: Log the run and redraw
         run: |
-          python3 scripts/heartbeat.py
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            result=$(python3 scripts/heartbeat.py --log)
+            message="chore: $result [automated]"
+          else
+            python3 scripts/heartbeat.py
+            message="chore: redraw profile [automated]"
+          fi
           git config user.name "runningVs"
           git config user.email "115737296+runningVs@users.noreply.github.com"
-          git add activity.log README.md
-          git commit -m "chore: heartbeat [automated] $(date -u +%F)"
+          git add activity.log README.md assets
+          git diff --cached --quiet && exit 0
+          git commit -m "$message"
           git push

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 572" role="img" aria-label="Delay of the last 14 runs, newest first">
+<rect width="800" height="572" rx="16" fill="#b5452f"/><g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#f6e7d8">
+<text x="128" y="44" text-anchor="middle" font-weight="600">06:17</text>
+<path d="M128 58V554" stroke="#f6e7d8" stroke-width="5" opacity="1"/>
+<text x="261" y="44" text-anchor="middle" font-weight="600">+6 h</text>
+<path d="M261 58V554" stroke="#f6e7d8" stroke-width="1.5" opacity="0.35"/>
+<text x="394" y="44" text-anchor="middle" font-weight="600">+12 h</text>
+<path d="M394 58V554" stroke="#f6e7d8" stroke-width="1.5" opacity="0.35"/>
+<text x="527" y="44" text-anchor="middle" font-weight="600">+18 h</text>
+<path d="M527 58V554" stroke="#f6e7d8" stroke-width="1.5" opacity="0.35"/>
+<text x="660" y="44" text-anchor="middle" font-weight="600">+24 h</text>
+<path d="M660 58V554" stroke="#f6e7d8" stroke-width="1.5" opacity="0.35"/>
+<text x="24" y="98">30 Dec</text>
+<path d="M128 91H307.55" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="307.55" cy="91" r="10" fill="#f6e7d8"/>
+<text x="776" y="98" text-anchor="end" fill="#f6e7d8" font-weight="400">8:06</text>
+<text x="24" y="132">29 Dec</text>
+<path d="M128 125H322.697" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="322.697" cy="125" r="10" fill="#f6e7d8"/>
+<text x="776" y="132" text-anchor="end" fill="#f6e7d8" font-weight="400">8:47</text>
+<text x="24" y="166">28 Dec</text>
+<path d="M128 159H359.642" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="359.642" cy="159" r="10" fill="#f6e7d8"/>
+<text x="776" y="166" text-anchor="end" fill="#f6e7d8" font-weight="400">10:27</text>
+<text x="24" y="200">27 Dec</text>
+<path d="M128 193H285.014" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="285.014" cy="193" r="10" fill="#f6e7d8"/>
+<text x="776" y="200" text-anchor="end" fill="#f6e7d8" font-weight="400">7:05</text>
+<text x="24" y="234">26 Dec</text>
+<path d="M128 227H280.581" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="280.581" cy="227" r="10" fill="#f6e7d8"/>
+<text x="776" y="234" text-anchor="end" fill="#f6e7d8" font-weight="400">6:53</text>
+<text x="24" y="268">25 Dec</text>
+<path d="M128 261H296.097" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="296.097" cy="261" r="10" fill="#f6e7d8"/>
+<text x="776" y="268" text-anchor="end" fill="#f6e7d8" font-weight="400">7:35</text>
+<text x="24" y="302">24 Dec</text>
+<path d="M128 295H297.575" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="297.575" cy="295" r="10" fill="#f6e7d8"/>
+<text x="776" y="302" text-anchor="end" fill="#f6e7d8" font-weight="400">7:39</text>
+<text x="24" y="336">23 Dec</text>
+<path d="M128 329H296.097" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="296.097" cy="329" r="10" fill="#f6e7d8"/>
+<text x="776" y="336" text-anchor="end" fill="#f6e7d8" font-weight="400">7:35</text>
+<text x="24" y="370">22 Dec</text>
+<path d="M128 363H301.269" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="301.269" cy="363" r="10" fill="#f6e7d8"/>
+<text x="776" y="370" text-anchor="end" fill="#f6e7d8" font-weight="400">7:49</text>
+<text x="24" y="404">21 Dec</text>
+<path d="M128 397H331.933" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="331.933" cy="397" r="10" fill="#f6e7d8"/>
+<text x="776" y="404" text-anchor="end" fill="#f6e7d8" font-weight="400">9:12</text>
+<text x="24" y="438">20 Dec</text>
+<path d="M128 431H262.847" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="262.847" cy="431" r="10" fill="#f6e7d8"/>
+<text x="776" y="438" text-anchor="end" fill="#f6e7d8" font-weight="400">6:05</text>
+<text x="24" y="472">19 Dec</text>
+<path d="M128 465H259.892" stroke="#ffc94a" stroke-width="10"/>
+<circle cx="259.892" cy="465" r="10" fill="#ffc94a"/>
+<text x="776" y="472" text-anchor="end" fill="#ffc94a" font-weight="700">5:57</text>
+<text x="24" y="506">18 Dec</text>
+<path d="M128 499H273.192" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="273.192" cy="499" r="10" fill="#f6e7d8"/>
+<text x="776" y="506" text-anchor="end" fill="#f6e7d8" font-weight="400">6:33</text>
+<text x="24" y="540">17 Dec</text>
+<path d="M128 533H280.581" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="280.581" cy="533" r="10" fill="#f6e7d8"/>
+<text x="776" y="540" text-anchor="end" fill="#f6e7d8" font-weight="400">6:53</text>
+</g></svg>
