@@ -10,60 +10,60 @@
 <path d="M527 58V554" stroke="#f6e7d8" stroke-width="1.5" opacity="0.35"/>
 <text x="660" y="44" text-anchor="middle" font-weight="600">+24 h</text>
 <path d="M660 58V554" stroke="#f6e7d8" stroke-width="1.5" opacity="0.35"/>
-<text x="24" y="98">31 Dec</text>
-<path d="M128 91H311.983" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="311.983" cy="91" r="10" fill="#f6e7d8"/>
-<text x="776" y="98" text-anchor="end" fill="#f6e7d8" font-weight="400">8:18</text>
-<text x="24" y="132">30 Dec</text>
-<path d="M128 125H307.55" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="307.55" cy="125" r="10" fill="#f6e7d8"/>
-<text x="776" y="132" text-anchor="end" fill="#f6e7d8" font-weight="400">8:06</text>
-<text x="24" y="166">29 Dec</text>
-<path d="M128 159H322.697" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="322.697" cy="159" r="10" fill="#f6e7d8"/>
-<text x="776" y="166" text-anchor="end" fill="#f6e7d8" font-weight="400">8:47</text>
-<text x="24" y="200">28 Dec</text>
-<path d="M128 193H359.642" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="359.642" cy="193" r="10" fill="#f6e7d8"/>
-<text x="776" y="200" text-anchor="end" fill="#f6e7d8" font-weight="400">10:27</text>
-<text x="24" y="234">27 Dec</text>
-<path d="M128 227H285.014" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="285.014" cy="227" r="10" fill="#f6e7d8"/>
-<text x="776" y="234" text-anchor="end" fill="#f6e7d8" font-weight="400">7:05</text>
-<text x="24" y="268">26 Dec</text>
-<path d="M128 261H280.581" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="280.581" cy="261" r="10" fill="#f6e7d8"/>
-<text x="776" y="268" text-anchor="end" fill="#f6e7d8" font-weight="400">6:53</text>
-<text x="24" y="302">25 Dec</text>
-<path d="M128 295H296.097" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="296.097" cy="295" r="10" fill="#f6e7d8"/>
-<text x="776" y="302" text-anchor="end" fill="#f6e7d8" font-weight="400">7:35</text>
-<text x="24" y="336">24 Dec</text>
-<path d="M128 329H297.575" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="297.575" cy="329" r="10" fill="#f6e7d8"/>
-<text x="776" y="336" text-anchor="end" fill="#f6e7d8" font-weight="400">7:39</text>
-<text x="24" y="370">23 Dec</text>
-<path d="M128 363H296.097" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="296.097" cy="363" r="10" fill="#f6e7d8"/>
-<text x="776" y="370" text-anchor="end" fill="#f6e7d8" font-weight="400">7:35</text>
-<text x="24" y="404">22 Dec</text>
-<path d="M128 397H301.269" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="301.269" cy="397" r="10" fill="#f6e7d8"/>
-<text x="776" y="404" text-anchor="end" fill="#f6e7d8" font-weight="400">7:49</text>
-<text x="24" y="438">21 Dec</text>
-<path d="M128 431H331.933" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="331.933" cy="431" r="10" fill="#f6e7d8"/>
-<text x="776" y="438" text-anchor="end" fill="#f6e7d8" font-weight="400">9:12</text>
-<text x="24" y="472">20 Dec</text>
-<path d="M128 465H262.847" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="262.847" cy="465" r="10" fill="#f6e7d8"/>
-<text x="776" y="472" text-anchor="end" fill="#f6e7d8" font-weight="400">6:05</text>
-<text x="24" y="506">19 Dec</text>
-<path d="M128 499H259.892" stroke="#ffc94a" stroke-width="10"/>
-<circle cx="259.892" cy="499" r="10" fill="#ffc94a"/>
-<text x="776" y="506" text-anchor="end" fill="#ffc94a" font-weight="700">5:57</text>
-<text x="24" y="540">18 Dec</text>
-<path d="M128 533H273.192" stroke="#f6e7d8" stroke-width="10"/>
-<circle cx="273.192" cy="533" r="10" fill="#f6e7d8"/>
-<text x="776" y="540" text-anchor="end" fill="#f6e7d8" font-weight="400">6:33</text>
+<text x="24" y="98">01 Jan</text>
+<path d="M128 91H320.85" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="320.85" cy="91" r="10" fill="#f6e7d8"/>
+<text x="776" y="98" text-anchor="end" fill="#f6e7d8" font-weight="400">8:42</text>
+<text x="24" y="132">31 Dec</text>
+<path d="M128 125H311.983" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="311.983" cy="125" r="10" fill="#f6e7d8"/>
+<text x="776" y="132" text-anchor="end" fill="#f6e7d8" font-weight="400">8:18</text>
+<text x="24" y="166">30 Dec</text>
+<path d="M128 159H307.55" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="307.55" cy="159" r="10" fill="#f6e7d8"/>
+<text x="776" y="166" text-anchor="end" fill="#f6e7d8" font-weight="400">8:06</text>
+<text x="24" y="200">29 Dec</text>
+<path d="M128 193H322.697" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="322.697" cy="193" r="10" fill="#f6e7d8"/>
+<text x="776" y="200" text-anchor="end" fill="#f6e7d8" font-weight="400">8:47</text>
+<text x="24" y="234">28 Dec</text>
+<path d="M128 227H359.642" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="359.642" cy="227" r="10" fill="#f6e7d8"/>
+<text x="776" y="234" text-anchor="end" fill="#f6e7d8" font-weight="400">10:27</text>
+<text x="24" y="268">27 Dec</text>
+<path d="M128 261H285.014" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="285.014" cy="261" r="10" fill="#f6e7d8"/>
+<text x="776" y="268" text-anchor="end" fill="#f6e7d8" font-weight="400">7:05</text>
+<text x="24" y="302">26 Dec</text>
+<path d="M128 295H280.581" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="280.581" cy="295" r="10" fill="#f6e7d8"/>
+<text x="776" y="302" text-anchor="end" fill="#f6e7d8" font-weight="400">6:53</text>
+<text x="24" y="336">25 Dec</text>
+<path d="M128 329H296.097" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="296.097" cy="329" r="10" fill="#f6e7d8"/>
+<text x="776" y="336" text-anchor="end" fill="#f6e7d8" font-weight="400">7:35</text>
+<text x="24" y="370">24 Dec</text>
+<path d="M128 363H297.575" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="297.575" cy="363" r="10" fill="#f6e7d8"/>
+<text x="776" y="370" text-anchor="end" fill="#f6e7d8" font-weight="400">7:39</text>
+<text x="24" y="404">23 Dec</text>
+<path d="M128 397H296.097" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="296.097" cy="397" r="10" fill="#f6e7d8"/>
+<text x="776" y="404" text-anchor="end" fill="#f6e7d8" font-weight="400">7:35</text>
+<text x="24" y="438">22 Dec</text>
+<path d="M128 431H301.269" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="301.269" cy="431" r="10" fill="#f6e7d8"/>
+<text x="776" y="438" text-anchor="end" fill="#f6e7d8" font-weight="400">7:49</text>
+<text x="24" y="472">21 Dec</text>
+<path d="M128 465H331.933" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="331.933" cy="465" r="10" fill="#f6e7d8"/>
+<text x="776" y="472" text-anchor="end" fill="#f6e7d8" font-weight="400">9:12</text>
+<text x="24" y="506">20 Dec</text>
+<path d="M128 499H262.847" stroke="#f6e7d8" stroke-width="10"/>
+<circle cx="262.847" cy="499" r="10" fill="#f6e7d8"/>
+<text x="776" y="506" text-anchor="end" fill="#f6e7d8" font-weight="400">6:05</text>
+<text x="24" y="540">19 Dec</text>
+<path d="M128 533H259.892" stroke="#ffc94a" stroke-width="10"/>
+<circle cx="259.892" cy="533" r="10" fill="#ffc94a"/>
+<text x="776" y="540" text-anchor="end" fill="#ffc94a" font-weight="700">5:57</text>
 </g></svg>
